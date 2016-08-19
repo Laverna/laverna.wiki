@@ -8,7 +8,7 @@ You can ask questions on Twitter (@lavernaApp), IRC (#laverna), [Gitter](https:/
 
 You can build the electron app by installing electron-prebuilt globally via the NPM 
 
-`npm inenterstall -g electron-prebuilt`
+`npm install -g electron-prebuilt`
 
  After that, you go in the Laverna folder and start electron:
 
