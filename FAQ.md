@@ -4,6 +4,14 @@
 
 You can ask questions on Twitter (@lavernaApp), IRC (#laverna), [Gitter](https://gitter.im/Laverna/laverna), or [email](mailto:lavernaproject@gmail.com)
 
+### How to build the electron app?
+
+You can build the electron app by installing electron-prebuilt globally via the NPM (npm install -g electron-prebuilt). After that, you go in the Laverna folder and enter:
+
+`electron .`
+
+Now the app should be built.
+
 ### How do you use TAGS?
 
 You can create or attach tags by using hashtags. For example, if you write in a note `#mytag`, it will attach a tag (in this case `mytag`). If a tag doesn't exist, Laverna will automatically create it.
