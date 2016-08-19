@@ -30,11 +30,13 @@ Suppose you want to work on the french translation. This is a way to find the di
     cat fr/translation.json| cut -d: -f1>/tmp/fr.txt
     diff /tmp/en.txt /tmp/fr.txt
 
-### Is it possible to reset the encryption key?
+### Is it possible to reset the encryption key without the password?
 
-No, it's not possible to reset encryption password without knowing the password.
+No, it's not possible to reset encryption key without knowing the password.
 
 ### How to remove everything and start over?
+
+**Caution, this will delete ALL of your data in Laverna. Be careful!**
 
 1. Clean your cache
 2. Remove IndexedDB database; in the browser, enter this in the javascript console: `indexedDB.deleteDatabase('notes-db')`, in the app you remove the database folder, which is here: `%USERPROFILE%\AppData\Local\Chromium\Laverna` on Windows and here: `~/.config/chromium/laverna` on Linux.
@@ -50,3 +52,16 @@ There is no "official" mobile solution, but you can [build the mobile applicatio
 ### Can I use https://laverna.cc/dropbox.html link in Dropbox App Panel to use Sync on my own shared hosting?
 
 Unfortunately if you are using it on your own shared hosting, you will not be able to use https://laverna.cc/dropbox.html as confirmation link. You should setup SSL certificate on your server. It can be self-signed certificate if you want to make things simple.
+
+### Which database does Laverna use to store data?
+
+It uses indexedDB to store data. If your browser doesn't support this, it uses either WebSQL or localStorage.
+
+### How can I read out my notes from the web app?
+
+This is not possible in Laverna, because there is no way to store data to your file system from a web app. If you need this feature nevertheless, you should use the desktop app.
+
+
+
+
+
