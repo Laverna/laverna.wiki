@@ -74,7 +74,17 @@ It uses indexedDB to store data. If your browser doesn't support this, it uses e
 
 This is not possible in Laverna, because there is no way to store data to your file system from a web app. If you need this feature nevertheless, you should use the desktop app.
 
+### How to connect Laverna with Dropbox?
 
+1. If you don't have a Dropbox account, create one at https://www.dropbox.com/
+2. Login to the Dropbox API (https://www.dropbox.com/developers ) with your Dropbox account
+3. Go to "My Apps" -> "Create App"
+4. Select "Dropbox API", "Full Dropbox" and choose a name for your app after that
+5. Go in the Settings of your app
+6. In Redirect URIs, add "http://localhost:9000/dropbox.html" and "https://laverna.cc/app/dropbox.html" (both without quotes)
+7. Allow implicit grant
+9. Open Laverna and go to Settings -> Sync
+10. Select Dropbox as Cloud storage
+11. Copy the App key from your Dropbox app to the Dropbox API key text field in Laverna
 
-
-
+Now Laverna should sync to your Dropbox account.
