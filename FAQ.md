@@ -60,7 +60,7 @@ Did you import your settings? It doesn't sync encryption settings to cloud stora
 
 ### How to use the offline modus on mobile devices?
 
-There is no "official" mobile solution, but you can [build the mobile application yourself](#174). Hopefully we will eventually release a mobile build ourselves when we feel that it is ready.
+There is no "official" mobile solution, but you can [build the mobile application yourself, issue #174](../../issues/174). Hopefully we will eventually release a mobile build ourselves when we feel that it is ready.
 
 ### Can I use https://laverna.cc/dropbox.html link in Dropbox App Panel to use Sync on my own shared hosting?
 
