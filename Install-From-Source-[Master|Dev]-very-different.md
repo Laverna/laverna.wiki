@@ -1,4 +1,5 @@
 Master: https://github.com/Laverna/laverna/tree/master#installation-from-source
+
 uses bower:
 ```
 $ npm install
@@ -9,4 +10,5 @@ $ cd ..
 ```
 ---
 Dev: https://github.com/Laverna/laverna/tree/dev#installation-from-source
+
 `$ npm run setup`
