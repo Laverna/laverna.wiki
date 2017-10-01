@@ -81,17 +81,10 @@ This is not possible in Laverna, because there is no way to store data to your f
 3. Go to "My Apps" -> "Create App"
 4. Select "Dropbox API", "App folder" and choose a name for your app after that
 5. Go in the Settings of your app
-6. In Redirect URIs, add "http://localhost:9000/dropbox.html" and "https://laverna.cc/app/dropbox.html" (both without quotes)
+6. In Redirect URIs, add "http://localhost:9000/" and "https://laverna.cc/app/dropbox.html" (both without quotes)
 7. Allow implicit grant
 9. Open Laverna and go to Settings -> Sync
 10. Select Dropbox as Cloud storage
 11. Copy the App key from your Dropbox app to the Dropbox API key text field in Laverna
 
 Now Laverna should sync to your Dropbox account.
-
-### How do I migrate from Dropbox API v1 to v2? (Laverna 0.7.5+)
-
-1. Backup your Laverna data to be safe: Settings -> Import & Export -> Export data
-2. Open Laverna settings, go to Sync
-3. From the dropdown, change "Dropbox" to "No" and hit Save
-4. Perform the steps in [How to connect Laverna with Dropbox?](#how-to-connect-laverna-with-dropbox) to setup a new Dropbox app using API v2.
