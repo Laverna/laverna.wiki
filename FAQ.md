@@ -81,7 +81,7 @@ This is not possible in Laverna, because there is no way to store data to your f
 3. Go to "My Apps" -> "Create App"
 4. Select "Dropbox API", "App folder" and choose a name for your app after that
 5. Go in the Settings of your app
-6. In Redirect URIs, add "http://localhost:9000/" and "https://laverna.cc/app/" (both without quotes)
+6. In Redirect URIs, add "http://localhost:9000/" and "https://laverna.cc/app/" and "http://localhost:9000/dropbox.html" (both without quotes)
 7. Allow implicit grant
 9. Open Laverna and go to Settings -> Sync
 10. Select Dropbox as Cloud storage
