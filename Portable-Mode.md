@@ -16,6 +16,10 @@ You have to use an absolute path like
 ```
 .\laverna.exe --data-dir=D:\laverna-data
 ```
+or the (ugly) relative path
+```
+laverna.exe --data-dir=../../laverna-data
+```
 
 ### Linux
 See [Portable version](https://github.com/Laverna/laverna/issues/537).
