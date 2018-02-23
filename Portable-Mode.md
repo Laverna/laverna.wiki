@@ -11,6 +11,11 @@ Portable mode means:
 
 ## How To Run Laverna in Portable Mode
 ### Windows
+Same like [Portable version](https://github.com/Laverna/laverna/issues/537).
+You have to use an absolute path like
+```
+.\laverna.exe --data-dir=D:\laverna-data
+```
 
 ### Linux
 See [Portable version](https://github.com/Laverna/laverna/issues/537).
