@@ -7,4 +7,4 @@
   - Systemd service added (if you are hosting the app).
   - Firewalld definition files added.
   - Packaged from pre-built binaries for now. Closing in on fully built from source-code.
-* Not working: [Centos 7/RHEL 7](https://copr.fedorainfracloud.org/coprs/frostphantom/laverna/) (COPR)
+* Not yet functional: [Centos 7/RHEL 7](https://copr.fedorainfracloud.org/coprs/frostphantom/laverna/) (COPR)
