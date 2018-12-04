@@ -1,3 +1,8 @@
+***WARNING:  
+THESE PACKAGES MAY REMAIN TEMPORARILY BUT SINCE LAVERNA IS A DEAD PROJECT, THESE PACKAGES WILL NOT BE MAINTAINED!!***
+
+---
+
 *Disclaimer*: These packages are not maintained or verified by the project.
 
 ### RPM (Red Hat Linux family)
