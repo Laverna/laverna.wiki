@@ -1,3 +1,6 @@
+# NOTICE: [Laverna is Dead](https://github.com/Laverna/laverna/wiki/DEAD-PROJECT-ALERT)
+---
+
 # Portable Mode
 
 Laverna can support working in Portable Mode.
