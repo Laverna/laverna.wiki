@@ -1,3 +1,7 @@
+NOTICE: [Laverna is Dead](https://github.com/Laverna/laverna/wiki/DEAD-PROJECT-ALERT)
+
+---
+
 # FAQ
 
 ### Where can we ask questions?
