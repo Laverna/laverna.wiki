@@ -9,9 +9,6 @@ THESE PACKAGES MAY REMAIN TEMPORARILY, BUT SINCE [LAVERNA IS A DEAD PROJECT](htt
 
 Multiple build projects going on...
 
-* Fedora Linux, CentOS/RHEL 7: <https://github.com/taw00/laverna-rpm>
-  - Fully functional for desktop usage, to include added desktop icons.
-  - Systemd service added (if you are hosting the app).
-  - Firewalld definition files added.
-  - Packaged from pre-built binaries for now. Closing in on fully built from source-code.
+* ~~Fedora Linux, CentOS/RHEL 7: <https://github.com/taw00/laverna-rpm>~~
+  - Maintainer has closed down this effort since... Laverna has been abandoned.
 * [Centos 7/RHEL 7](https://copr.fedorainfracloud.org/coprs/frostphantom/laverna/) (COPR)
