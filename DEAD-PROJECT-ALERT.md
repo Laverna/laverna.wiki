@@ -1,6 +1,6 @@
 # Laverna is a dead project
 
-This project has been abandoned ~~for reasons we can only speculate~~ (update: See <https://github.com/Laverna/laverna/issues/991#issuecomment-470193419>).
+This project has been abandoned ~~for reasons we can only speculate~~ (update: See <https://github.com/Laverna/laverna/issues/971#issuecomment-411423965>).
 
 Please visit one of the derived forks or choose an alternative.
 
